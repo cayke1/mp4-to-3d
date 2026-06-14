@@ -1,0 +1,56 @@
+# Node
+node_modules/
+.next/
+dist/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data (diretórios de runtime — nunca commitar)
+data/
+uploads/
+artifacts/
+
+# Arquivos grandes gerados
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.glb
+*.gltf
+*.db
+*.sqlite
+
+# Fixtures binárias de teste são a exceção — forçar inclusão
+!apps/api/tests/fixtures/**
+
+# Env
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.local.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp

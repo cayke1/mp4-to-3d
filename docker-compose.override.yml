@@ -1,0 +1,20 @@
+# Overrides para desenvolvimento local.
+# Este arquivo é mesclado automaticamente pelo docker-compose.
+# Mantém stubs habilitados para rodar sem GPU, COLMAP ou Nerfstudio.
+
+services:
+  api:
+    environment:
+      - USE_REAL_FFMPEG=false
+      - USE_REAL_COLMAP=false
+      - USE_REAL_NERF=false
+    volumes:
+      - ./apps/api:/app  # hot reload em dev
+
+  worker:
+    environment:
+      - USE_REAL_FFMPEG=false
+      - USE_REAL_COLMAP=false
+      - USE_REAL_NERF=false
+    volumes:
+      - ./apps/api:/app

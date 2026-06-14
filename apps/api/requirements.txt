@@ -1,0 +1,21 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
+# Database — >=2.0.40 inclui fix para Python 3.14 (Union.__getitem__ API change)
+sqlalchemy>=2.0.40
+aiosqlite>=0.20.0
+
+# Task queue
+celery==5.4.0
+redis==5.2.1
+
+# Settings
+pydantic-settings==2.7.0
+
+# Logging
+structlog==24.4.0
+
+# Async Redis (para WebSocket pubsub)
+# redis[asyncio] já inclui aioredis via redis 4.x+
